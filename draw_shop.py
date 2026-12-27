@@ -56,8 +56,9 @@ def main():
              (210, 70), (800, 60), (60, 520), (965, 560), (140, 640), (890, 660)]
     for x, y in stars:
         d.ellipse([x - 4, y - 4, x + 4, y + 4], fill=CREAM)
-    d.ellipse([852, 56, 952, 156], fill=CREAM)
-    d.ellipse([822, 44, 912, 144], fill=(30, 40, 76))
+    d.ellipse([862, 62, 946, 146], fill=CREAM)
+    d.ellipse([884, 84, 902, 102], fill=(232, 220, 196))
+    d.ellipse([912, 112, 926, 126], fill=(232, 220, 196))
 
     # The lantern building: glass body
     bx0, bx1, by0, by1 = 262, 762, 300, 856
@@ -75,7 +76,7 @@ def main():
 
     # Sign band across the glass, name in large letters
     d.rounded_rectangle([222, 330, 802, 452], 26, fill=TEAL_D, outline=AMBER, width=6)
-    d.text((512, 372), "THE LANTERN SHOP", font=font(serif_b, 56), fill=CREAM, anchor="mm")
+    d.text((512, 372), "THE LANTERN SHOP", font=font(serif_b, 47), fill=CREAM, anchor="mm")
     d.text((512, 424), "light for night owls · open all night", font=font(sans, 28),
            fill=AMBER_L, anchor="mm")
 
@@ -85,7 +86,7 @@ def main():
                             outline=TEAL_D, width=8)
         lantern(d, wx, 578, 62)
     d.text((368, 700), "from $2", font=font(sans_b, 30), fill=TEAL_D, anchor="mm")
-    d.text((656, 700), "warm glow", font=font(sans_b, 30), fill=TEAL_D, anchor="mm")
+    d.text((664, 700), "warm glow", font=font(sans_b, 26), fill=TEAL_D, anchor="mm")
 
     # Door in the middle, number 27 above it
     d.rounded_rectangle([446, 560, 578, 856], 30, fill=TEAL, outline=TEAL_D, width=10)
